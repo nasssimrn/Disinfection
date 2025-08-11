@@ -1,0 +1,67 @@
+<!-- activity_main.xml -->
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF0F5"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="آموزش غلظت محلول‌های کنترول عفونت"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#FF69B4"
+        android:gravity="center"
+        android:layout_marginBottom="20dp" />
+
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/cherry_blossom"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/btnLearn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="آموزش غلظت‌ها"
+        android:textSize="18sp"
+        android:background="#FFB6C1"
+        android:textColor="#8B008B"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnCalculator"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="محاسبه‌گر غلظت"
+        android:textSize="18sp"
+        android:background="#FFB6C1"
+        android:textColor="#8B008B"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnExamples"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="مثال‌های عملی"
+        android:textSize="18sp"
+        android:background="#FFB6C1"
+        android:textColor="#8B008B"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnReference"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="منابع مرجع"
+        android:textSize="18sp"
+        android:background="#FFB6C1"
+        android:textColor="#8B008B" />
+
+</LinearLayout>
